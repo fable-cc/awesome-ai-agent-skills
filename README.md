@@ -130,6 +130,7 @@ npx skills add <owner>/<repo>   # 经 skills.sh（Vercel 官方）安装
 | skills.sh | Vercel 官方发现/安装 | https://skills.sh | `npx skills add owner/repo`，按安装量排序，首选 |
 | skillsmp.com | 穷举搜索 320 万 SKILL.md | https://skillsmp.com | 不认证质量，装前必审 |
 | localskills.sh | 中立评测博客 | https://localskills.sh | 适合横向对比 |
+| ClawHub | OpenClaw 官方技能市场（5700+） | https://hub.openclaw.ai | 仅 OpenClaw 生态；只装官方签名 publisher；曾曝恶意投放事件 |
 
 ### 工具链
 
