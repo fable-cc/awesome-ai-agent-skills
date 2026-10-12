@@ -1,0 +1,41 @@
+# CC0 1.0 Universal — 公共领域贡献声明
+
+本项目（awesome-ai-agent-skills，优质 AI Agent Skill 仓库清单）的内容
+已由作者放弃其在全世界范围内依据著作权法（包括所有相关及邻接权利）对该作品
+享有的全部权利，将作品贡献至公共领域。
+
+你可以复制、修改、分发和执行本作品，甚至可用于商业目的，无需任何许可。
+
+---
+
+## 为什么清单类项目用 CC0 而不是 MIT
+
+- **MIT** 是软件许可证，处理的是「代码被复制、修改、分发」的场景，要求保留版权声明。
+- **清单（curated list）** 的主体是「文字描述 + 链接的编排」，更接近内容作品。
+  主流做法（如 sindresorhus/awesome）使用 CC0，让任何人都能自由摘录、翻译、二次整理，
+  最大化传播 —— 这正是清单类项目的目的。
+- 如果你的清单里**包含可执行脚本**，可以对脚本部分单独声明 MIT，其余内容用 CC0。
+
+---
+
+## 关于清单中收录的第三方项目
+
+本清单仅收录**链接、名称与简短描述**，不对被收录项目主张任何权利。
+被收录项目各自保留其原始许可证。
+
+所有星标数据来自 GitHub 公开 API，核验日期标注在 README 中。
+
+---
+
+## No Copyright
+
+The person who associated a work with this deed has dedicated the work to the
+public domain by waiving all of his or her rights to the work worldwide under
+copyright law, including all related and neighboring rights, to the extent
+allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission.
+
+For the full legal text, see:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
