@@ -53,6 +53,7 @@ npx skills add <owner>/<repo>   # 经 skills.sh（Vercel 官方）安装
 | thedotmack/claude-mem | 跨会话持久化记忆 | https://github.com/thedotmack/claude-mem | 93.7k | 按 README 安装 |
 | vercel-labs/agent-browser | token 高效浏览器自动化 CLI | https://github.com/vercel-labs/agent-browser | 42.4k | 按 README 安装 CLI |
 | hashicorp/agent-skills | Terraform/IaC | https://github.com/hashicorp/agent-skills | 864 | `npx skills add hashicorp/agent-skills` |
+| DeadInternetStudios/100x-engineer-skill | 先规划再编码,完成前用测试与形式化验证把关的工程技能集 | https://github.com/DeadInternetStudios/100x-engineer-skill | 763 | 按 README 安装(npm 全局安装后运行 100x install) |
 | microsoft/skills | Azure/SDK 生态 | https://github.com/microsoft/skills | 3k | `npx skills add microsoft/skills` |
 
 ### 前端设计
